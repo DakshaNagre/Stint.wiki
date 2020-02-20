@@ -11,3 +11,4 @@ Stint helps you to make note of stuff you need to do and reminds you accordingly
 5. User can look at the calendar to get the list of task which are to do on that day.
 
 ** *Documentation*
+
